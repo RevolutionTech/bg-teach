@@ -237,6 +237,10 @@ const TEACH_ENTRIES: TeachEntry[] = [
     title: "Phantom Ink: Arcana",
   },
   {
+    teachId: "psychic-pizza-deliverers-go-to-the-ghost-town",
+    title: "Psychic Pizza Deliverers Go to the Ghost Town",
+  },
+  {
     teachId: "pollen",
     title: "Pollen",
   },
