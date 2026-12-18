@@ -217,6 +217,10 @@ const TEACH_ENTRIES: TeachEntry[] = [
     title: "Money!",
   },
   {
+    teachId: "mori",
+    title: "Mori",
+  },
+  {
     teachId: "nyctophobia-vampire",
     title: "Nyctophobia: Vampire Encounter",
   },
